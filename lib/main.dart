@@ -46,8 +46,9 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         useMaterial3: true,
         brightness: Brightness.dark,
-        fontFamily: GoogleFonts.inter().fontFamily, // Inter Font Global
-        textTheme: GoogleFonts.interTextTheme(
+        fontFamily:
+            GoogleFonts.cairo().fontFamily, // Cairo supports Arabic & English
+        textTheme: GoogleFonts.cairoTextTheme(
           Theme.of(context).textTheme,
         ).apply(bodyColor: Colors.white, displayColor: Colors.white),
         colorScheme: ColorScheme.fromSeed(
